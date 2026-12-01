@@ -222,6 +222,41 @@ export async function getYazilarByKategori(kategoriSlug: string, client?: Db): P
   return (data as unknown as OzetSatir[]).map(ozetle);
 }
 
+/**
+ * Birden çok kategorinin yayındaki en yeni yazıları (eğitim sayfasının
+ * rehberler bölümü). Kategoriler tek sorguda; sırayı yayın tarihi belirliyor.
+ */
+export async function getKategorilerinSonYazilari(
+  kategoriSluglari: string[],
+  sinir: number,
+  client?: Db,
+): Promise<{ yazilar: YaziOzet[]; kategoriler: { slug: string; ad: string }[] }> {
+  if (kategoriSluglari.length === 0) return { yazilar: [], kategoriler: [] };
+  const supabase = client ?? createPublicClient();
+  const { data: katlar } = await supabase.from("categories").select("id, slug, ad").in("slug", kategoriSluglari);
+  if (!katlar || katlar.length === 0) return { yazilar: [], kategoriler: [] };
+  const { data, error } = await supabase
+    .from("posts")
+    .select(OZET_SELECT)
+    .eq("durum", "yayin")
+    .in(
+      "kategori_id",
+      katlar.map((k) => k.id),
+    )
+    .order("yayin_tarihi", { ascending: false, nullsFirst: false })
+    .limit(sinir);
+  if (error) {
+    console.error("[yazilar] getKategorilerinSonYazilari:", error.message);
+    return { yazilar: [], kategoriler: [] };
+  }
+  // Kategoriler istenen sırada (ilk kategori bölüm başlığını veriyor).
+  const kategoriler = kategoriSluglari
+    .map((s) => katlar.find((k) => k.slug === s))
+    .filter((k): k is NonNullable<typeof k> => Boolean(k))
+    .map((k) => ({ slug: k.slug, ad: k.ad }));
+  return { yazilar: (data as unknown as OzetSatir[]).map(ozetle), kategoriler };
+}
+
 /** Tüm kategoriler (sıraya göre). Herkese açık okuma. */
 export const getKategoriler = cache(async (client?: Db): Promise<Kategori[]> => {
   const supabase = client ?? createPublicClient();

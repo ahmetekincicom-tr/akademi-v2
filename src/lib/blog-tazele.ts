@@ -19,6 +19,9 @@ export function blogSayfalariniTazele(slugs: (string | null | undefined)[]): voi
   revalidatePath("/blog");
   revalidatePath("/blog/rss.xml");
   revalidatePath("/sitemap.xml");
+  // Eğitim sayfalarının altındaki "rehberler" bölümü yayındaki yazılardan
+  // besleniyor: yazı yayına girince ya da kalkınca orası da yenilensin.
+  revalidatePath("/egitimler/[slug]", "page");
   for (const slug of new Set(slugs.filter((s): s is string => Boolean(s)))) {
     revalidatePath(`/${slug}`);
   }

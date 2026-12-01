@@ -98,4 +98,10 @@ export const analiz = {
       gonder("blog_related_post_click", p);
     },
   },
+  egitim: {
+    /** Eğitim sayfasının alt kısmındaki rehber kartı tıklandı (eğitimden yazıya). */
+    rehberTikla(p: { course_slug: string; destination_post_slug: string; position: number }): void {
+      gonder("course_guide_click", p);
+    },
+  },
 };

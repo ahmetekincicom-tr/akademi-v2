@@ -67,3 +67,37 @@ export function ilgiliEgitim(kategoriSlug: string | null | undefined, egitimler:
   }
   return TUM_EGITIMLER;
 }
+
+/**
+ * Eğitim sayfasının "rehberler" bölümü: eğitimden yazılara.
+ *
+ * Yukarıdaki eşlemenin tersi. Yazıdan eğitime giden kart ile eğitimden
+ * yazılara giden bölüm AYNI tablodan besleniyor; biri değişince öteki de
+ * değişiyor, iki ayrı liste birbirinden kopmuyor.
+ *
+ * Sıra korunuyor: eğitimi ilk tercih olarak gösteren kategori önce gelir.
+ * Bölümün başlığı ve "tüm yazılar" bağlantısı ilk kategoriden kuruluyor.
+ */
+export function egitiminKategorileri(egitimSlug: string): string[] {
+  const birinci: string[] = [];
+  const diger: string[] = [];
+  for (const [kategori, egitimler] of Object.entries(KATEGORI_EGITIMLERI)) {
+    const sira = egitimler.indexOf(egitimSlug);
+    if (sira === 0) birinci.push(kategori);
+    else if (sira > 0) diger.push(kategori);
+  }
+  return [...birinci, ...diger];
+}
+
+/**
+ * Bölüm başlığında kategori adının yerine geçen kısa ad. Kategori adı
+ * ("Meta Business Manager") panelde değişebiliyor; başlık ise aranan
+ * ifadeyi taşısın diye burada sabit.
+ */
+const REHBER_BASLIKLARI: Record<string, string> = {
+  "meta-business-manager": "Meta Business rehberleri",
+};
+
+export function rehberBasligi(kategoriSlug: string, kategoriAdi: string): string {
+  return REHBER_BASLIKLARI[kategoriSlug] ?? `${kategoriAdi} rehberleri`;
+}
