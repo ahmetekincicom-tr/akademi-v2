@@ -113,21 +113,37 @@ const nextConfig: NextConfig = {
     oldukları için zaten boyutlandırmadan bir şey kazanmıyorlar.
   */
   images: {
-    remotePatterns: (() => {
-      const kok = process.env.NEXT_PUBLIC_SUPABASE_URL;
-      if (!kok) return [];
-      try {
-        return [
-          {
-            protocol: "https" as const,
-            hostname: new URL(kok).hostname,
-            pathname: "/storage/v1/object/public/**",
-          },
-        ];
-      } catch {
-        return [];
-      }
-    })(),
+    remotePatterns: [
+      ...(() => {
+        const kok = process.env.NEXT_PUBLIC_SUPABASE_URL;
+        if (!kok) return [];
+        try {
+          return [
+            {
+              protocol: "https" as const,
+              hostname: new URL(kok).hostname,
+              pathname: "/storage/v1/object/public/**",
+            },
+          ];
+        } catch {
+          return [];
+        }
+      })(),
+      /*
+        Sitenin kendi statik görselleri (public/egitim-gorsel, public/blog-gorsel),
+        kayıtta TAM adresle tutulduğunda. Kapak alanı depo yolu ya da tam adres
+        alıyor (lib/depo → depoUrl); tam adres verilen bir eğitim kapağı üye
+        panelindeki next/image'a geldiğinde bu izin olmadan "yapılandırılmamış
+        konak" hatasıyla paneli düşürürdü. Yalnızca bu iki klasör.
+      */
+      ...["ahmetekinciakademi.com", "panel.ahmetekinciakademi.com"].flatMap((hostname) =>
+        ["/egitim-gorsel/**", "/blog-gorsel/**"].map((pathname) => ({
+          protocol: "https" as const,
+          hostname,
+          pathname,
+        })),
+      ),
+    ],
   },
 
   /*

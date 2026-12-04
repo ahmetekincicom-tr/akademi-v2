@@ -28,6 +28,9 @@ export type IlgiliEgitim = {
 const KATEGORI_EGITIMLERI: Record<string, string[]> = {
   "sosyal-medya": ["sosyal-medya-ve-reklam-egitimi"],
   "meta-business-manager": ["meta-ads-egitimi"],
+  // Kategori henüz yok; ilk Google Ads yazısıyla açıldığında kendiliğinden
+  // bağlanır (yazıdan eğitime kart, eğitimden yazılara rehberler bölümü).
+  "google-ads": ["google-ads-egitimi"],
   tiktok: ["tiktok-ads-egitimi", "sosyal-medya-ve-reklam-egitimi"],
   "dijital-pazarlama": ["sosyal-medya-ve-reklam-egitimi"],
   // 27.10.2026: yapay zekâ yazıları şimdilik eğitime bağlanmıyor; eğitim
