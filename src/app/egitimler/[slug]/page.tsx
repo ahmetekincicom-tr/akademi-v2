@@ -24,6 +24,9 @@ import { EgitimYorumlari } from "@/components/site/EgitimYorumlari";
 import { WHATSAPP_NUMARALAR, egitimWhatsappMesaji } from "@/lib/iletisim";
 import { WhatsAppBaglantisi } from "@/components/site/WhatsAppBaglantisi";
 import { sayfaMeta, egitimSemasi, kirintiSemasi, sssSemasi } from "@/lib/seo";
+import { EgitimRehberleri } from "@/components/site/EgitimRehberleri";
+import { egitiminKategorileri, rehberBasligi } from "@/lib/blog-egitim";
+import { getKategorilerinSonYazilari } from "@/lib/yazilar";
 
 // Gerekçe: src/app/page.tsx
 export const revalidate = 3600;
@@ -188,11 +191,15 @@ export default async function CourseDetailPage({ params }: { params: Promise<{ s
   // Referans logoları site geneli TEK kaynaktan (getReferanslar): panelden
   // güncellenince ana sayfa, referanslar sayfası ve buradaki şerit birlikte
   // değişiyor.
-  const [icerik, referanslar, tumYorumlar] = await Promise.all([
+  const [icerik, referanslar, tumYorumlar, rehberler] = await Promise.all([
     getSiteIcerik(),
     getReferanslar(),
     getYorumlar(),
+    // Footer'ın üstündeki rehberler bölümü: eğitimle eşleşen kategorilerin
+    // en yeni yazıları (lib/blog-egitim eşlemesinin tersi).
+    getKategorilerinSonYazilari(egitiminKategorileri(course.slug), 6),
   ]);
+  const rehberKategorisi = rehberler.kategoriler[0] ?? null;
 
   // Yorumlar da site geneli tek kaynaktan (/yorumlar sayfasıyla aynı liste;
   // yayında olmayanları RLS zaten eliyor). Bu eğitime bağlanmış yorumlar
@@ -842,6 +849,13 @@ export default async function CourseDetailPage({ params }: { params: Promise<{ s
           </div>
         </aside>
       </div>
+
+      <EgitimRehberleri
+        egitimSlug={course.slug}
+        baslik={rehberKategorisi ? rehberBasligi(rehberKategorisi.slug, rehberKategorisi.ad) : "Konuyla ilgili yazılar"}
+        yazilar={rehberler.yazilar}
+        tumu={rehberKategorisi}
+      />
 
       <PublicFooter />
     </div>

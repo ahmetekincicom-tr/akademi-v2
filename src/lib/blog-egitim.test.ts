@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ilgiliEgitim, TUM_EGITIMLER, type EgitimOzeti } from "./blog-egitim";
+import { egitiminKategorileri, ilgiliEgitim, rehberBasligi, TUM_EGITIMLER, type EgitimOzeti } from "./blog-egitim";
 
 const egitimler: EgitimOzeti[] = [
   { slug: "meta-ads-egitimi", baslik: "Birebir Meta Business Eğitimi", aciklama: "Meta reklamlarını sıfırdan kurun.", cokYakinda: false },
@@ -34,5 +34,30 @@ describe("ilgiliEgitim", () => {
     expect(e.metin.length).toBeLessThanOrEqual(191);
     expect(e.metin.endsWith("…")).toBe(true);
     expect(e.metin).not.toMatch(/ …$/);
+  });
+});
+
+describe("egitiminKategorileri", () => {
+  it("eğitimi ilk tercih olarak gösteren kategoriler önce gelir", () => {
+    const k = egitiminKategorileri("sosyal-medya-ve-reklam-egitimi");
+    expect(k).toContain("sosyal-medya");
+    expect(k).toContain("dijital-pazarlama");
+    // TikTok yazıları bu eğitimi ikinci tercih olarak gösteriyor: sonda.
+    expect(k[k.length - 1]).toBe("tiktok");
+  });
+
+  it("Meta Business eğitimi Meta Business Manager kategorisinden beslenir", () => {
+    expect(egitiminKategorileri("meta-ads-egitimi")).toEqual(["meta-business-manager"]);
+  });
+
+  it("eşleşmeyen eğitim boş liste döner", () => {
+    expect(egitiminKategorileri("olmayan-egitim")).toEqual([]);
+  });
+});
+
+describe("rehberBasligi", () => {
+  it("tanımlı kısa başlığı ya da kategori adını kullanır", () => {
+    expect(rehberBasligi("meta-business-manager", "Meta Business Manager")).toBe("Meta Business rehberleri");
+    expect(rehberBasligi("tiktok", "TikTok")).toBe("TikTok rehberleri");
   });
 });
