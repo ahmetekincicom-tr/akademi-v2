@@ -1,0 +1,143 @@
+{
+  "teklifNo": "AE-2026-1206",
+  "tarih": "2026-12-06",
+  "gecerlilikGun": 15,
+  "musteri": {
+    "firma": "Köy Bahçesi Ocakbaşı",
+    "tamUnvan": "Ocakbaşı restoran · Bağlıca, Ankara"
+  },
+  "konu": "Sosyal medya yönetimi, Meta reklam yönetimi ve aylık video / fotoğraf çekimi",
+  "kapakBaslik": "Masalarınız [hafta içi de] dolsun.",
+  "kapsamBaslik": "Ocaktan [masaya] tek ekip",
+  "hizmetler": [
+    {
+      "kod": "sosyal-medya",
+      "paket": "restoran",
+      "etiket": "INSTAGRAM · FACEBOOK",
+      "sure": "Aylık",
+      "ozet": "Hesaplarınızın stratejisi, içerik takvimi, tasarımı ve paylaşımı baştan sona bizde; siz yalnız onay verirsiniz.",
+      "kapsam": [
+        "Hesap analizi, rakip restoran incelemesi ve iletişim dili",
+        "Aylık içerik planı ve paylaşım takvimi",
+        "Aylık 12 gönderi; Reels, karusel ve menü tanıtımları",
+        "Ocakbaşı, servis, bahçe ve müşteri anlarından içerikler",
+        "Profil, öne çıkanlar (menü, konum, rezervasyon) ve WhatsApp bağlantısı",
+        "Yorum ve mesajların takibi; rezervasyon sorularının ekibinize yönlendirilmesi"
+      ]
+    },
+    {
+      "kod": "meta-reklam",
+      "paket": "restoran",
+      "etiket": "META · BAĞLICA VE ÇEVRESİ · REZERVASYON",
+      "sure": "Aylık",
+      "not": "",
+      "ozet": "Bağlıca, Etimesgut, Eryaman ve Ümitköy çevresindeki kişileri restoranınıza ve rezervasyon hattınıza taşıyan reklamlar.",
+      "kapsam": [
+        "Reklam hesabı, sayfa ve WhatsApp bağlantılarının kontrolü ve kurulumu",
+        "Restoran çevresine konum hedefli rezervasyon, arama ve yol tarifi kampanyaları",
+        "Hafta içi akşam, hafta sonu kahvaltı / aile ve grup yemeği için ayrı kurgular",
+        "Video ve görsel kreatif testleri; işe yarayana bütçe aktarımı",
+        "Videoyu izleyen ve profili ziyaret edenlere yeniden hedefleme",
+        "Haftalık optimizasyon, aylık rapor ve değerlendirme görüşmesi"
+      ]
+    },
+    {
+      "kod": "icerik-uretimi",
+      "ad": "Video ve Fotoğraf Çekimi",
+      "paket": "restoran",
+      "etiket": "AYDA 4 ÇEKİM · YARIM GÜN · KURGU DAHİL",
+      "sure": "Ayda 4 çekim",
+      "ozet": "Haftada bir, restoranınızda yarım günlük çekim; ocağın başından servise, her hafta taze içerik ve reklam kreatifi.",
+      "kapsam": [
+        "Ayda 4 yarım günlük çekim (haftada bir)",
+        "Ocakbaşı, ızgara, sunum ve servis anları",
+        "Menü ve yemek fotoğrafları; bahçe ve mekân görüntüleri",
+        "Reels ve reklam videolarının kurgusu, altyazı ve müzik",
+        "Çekim öncesi içerik fikirleri ve çekim listesi"
+      ]
+    }
+  ],
+  "paketler": {
+    "restoran": {
+      "ad": "Sosyal Medya + Meta Reklam + Çekim Paketi",
+      "etiket": "Paket · Yönetim + reklam + ayda 4 yarım gün çekim",
+      "fiyat": 35000,
+      "periyot": "aylik"
+    }
+  },
+  "strateji": {
+    "kicker": "Müşteri kazanım planı",
+    "baslik": "Görenden [masadaki misafire].",
+    "metin": "Ocakbaşında karar gözle verilir. Ateşi, közü ve sunumu iştah açan videolarla gösteriyor, çevredeki kişileri rezervasyona ve yol tarifine yönlendiriyoruz.",
+    "yolHaritasi": [
+      {
+        "zaman": "1. ay · Kuruluş",
+        "baslik": "Temel ve ilk testler",
+        "maddeler": [
+          "Profil, menü ve konum düzeni",
+          "İlk çekimlerle içerik stoğu",
+          "Kitle ve kreatif testleri"
+        ]
+      },
+      {
+        "zaman": "2. ay · Ölçek",
+        "baslik": "İşe yarayanı büyütme",
+        "maddeler": [
+          "En çok rezervasyon getiren reklamlara bütçe",
+          "Yeniden hedefleme kampanyaları",
+          "Ekiple haftalık geri bildirim"
+        ]
+      },
+      {
+        "zaman": "3. ay · Büyüme",
+        "baslik": "Düzenli misafir akışı",
+        "maddeler": [
+          "Hafta içi doluluk kampanyaları",
+          "Özel gün ve grup yemeği kurguları",
+          "Tekrar gelen misafir içerikleri"
+        ]
+      }
+    ],
+    "taktikler": [
+      {
+        "baslik": "Ateşin başından videolar",
+        "metin": "Közde pişen etler, ızgara sesi ve sunum anları; ocakbaşını en iyi anlatan ve en çok izlenen içerikler."
+      },
+      {
+        "baslik": "Yakın çevreye odak",
+        "metin": "Bağlıca, Etimesgut, Eryaman ve Ümitköy'de yaşayan ve çevrede çalışan kişilere konum hedefli reklamlar."
+      },
+      {
+        "baslik": "Tek dokunuşla rezervasyon",
+        "metin": "Reklamlar doğrudan WhatsApp'a, aramaya ve yol tarifine açılır; misafir masa ayırtmak için uğraşmaz."
+      },
+      {
+        "baslik": "Hafta içi doluluk",
+        "metin": "Sakin günler için akşam yemeği ve iş çıkışı kampanyalarıyla hafta içi masaları doldururuz."
+      },
+      {
+        "baslik": "Aile ve grup yemekleri",
+        "metin": "Bahçe, kalabalık masa ve özel gün kutlamaları için ayrı içerik ve reklam kurguları."
+      },
+      {
+        "baslik": "Misafir yorumları",
+        "metin": "Memnun misafirlerin yorumları ve Google puanı içeriklerde öne çıkarılır; ilk kez gelecekler için güven oluşturur."
+      }
+    ]
+  },
+  "sartlar": [
+    "Fiyatlara KDV dahil değildir; KDV ayrıca gösterilmiştir.",
+    "Reklam bütçesi hizmet bedeline dahil değildir; doğrudan Meta'ya ödenir.",
+    "Bu teklif, son geçerlilik tarihine kadar geçerlidir."
+  ],
+  "paketOzeti": [
+    "Instagram ve Facebook yönetimi",
+    "Aylık 12 gönderi; Reels ve karusel",
+    "Ayda 4 yarım günlük çekim",
+    "Video kurgusu ve fotoğraf düzenleme",
+    "Meta reklam kurulumu ve yönetimi",
+    "Rezervasyon ve yol tarifi kampanyaları",
+    "Yorum ve mesaj takibi",
+    "Aylık rapor ve değerlendirme görüşmesi"
+  ]
+}

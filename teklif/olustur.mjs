@@ -512,6 +512,14 @@ function yatirimSayfasi(v, P, no = "02") {
         ${satirlar}
       </div>
 
+      ${
+        v.paketOzeti?.length
+          ? `<div class="ozet-kutu"><div class="mono-etiket">${e(v.paketOzetiBaslik || "Pakete dahil olanlar")}</div><ul>${v.paketOzeti
+              .map((m) => `<li><span class="tik">${IKON.tik}</span><span>${e(m)}</span></li>`)
+              .join("")}</ul></div>`
+          : ""
+      }
+
       <div class="yatirim-alt">
         ${teslim}
         <div class="toplam">${toplam}</div>

@@ -547,3 +547,10 @@ a { color: inherit; text-decoration: none; }
 .sy-olcum .mono-etiket { color: var(--yellow-text); flex: none; max-width: 34mm; line-height: 1.4; }
 .sy-olcum > div { display: flex; flex-wrap: wrap; gap: 1.4mm; }
 .sy-olcum span { padding: 1.2mm 3mm; border-radius: 5mm; background: #fff; border: 0.6pt solid #f2c23080; font-size: 8pt; font-weight: 600; color: var(--ink); }
+
+/* ücretlendirme: pakete dahil olanlar özeti */
+.ozet-kutu { padding: 5mm 6mm; border-radius: 3.6mm; background: #fffdf8; border: 0.6pt solid var(--line); }
+.ozet-kutu ul { list-style: none; margin-top: 3mm; display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm 6mm; }
+.ozet-kutu li { display: grid; grid-template-columns: 4.2mm 1fr; gap: 2.4mm; align-items: start; font-size: 8.6pt; line-height: 1.38; color: var(--body); }
+.ozet-kutu .tik { width: 4.2mm; height: 4.2mm; }
+.ozet-kutu .tik svg { width: 2.9mm; height: 2.9mm; }
