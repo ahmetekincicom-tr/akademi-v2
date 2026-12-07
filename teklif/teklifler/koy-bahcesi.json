@@ -81,69 +81,10 @@
       "periyot": "aylik"
     }
   },
-  "strateji": {
-    "kicker": "Müşteri kazanım planı",
-    "baslik": "Nasıl [ilerleyeceğiz]?",
-    "metin": "Ocakbaşında karar gözle verilir. Ateşi, közü ve sunumu gösteren içeriklerle markayı görünür kılıyor; reklamları rezervasyon, arama ve yol tarifine yönlendiriyoruz.",
-    "yolHaritasi": [
-      {
-        "zaman": "1. ay · Kuruluş",
-        "baslik": "Temel ve ilk testler",
-        "maddeler": [
-          "Profil, menü ve konum düzeni",
-          "İlk çekimlerle içerik stoğu",
-          "Kitle ve kreatif testleri"
-        ]
-      },
-      {
-        "zaman": "2. ay · Ölçek",
-        "baslik": "İşe yarayanı büyütme",
-        "maddeler": [
-          "En çok rezervasyon getiren reklamlara bütçe",
-          "Yeniden hedefleme kampanyaları",
-          "Ekiple haftalık geri bildirim"
-        ]
-      },
-      {
-        "zaman": "3. ay · Büyüme",
-        "baslik": "Büyüme",
-        "maddeler": [
-          "Hafta içi kampanyaları",
-          "Özel gün ve grup yemeği kurguları",
-          "UGC içeriklerle yeni kitleler"
-        ]
-      }
-    ],
-    "taktikler": [
-      {
-        "baslik": "Ateşin başından videolar",
-        "metin": "Közde pişen etler, ızgara sesi ve sunum anları; ocakbaşını en iyi anlatan ve en çok izlenen içerikler."
-      },
-      {
-        "baslik": "Yakın çevreye odak",
-        "metin": "Bağlıca, Etimesgut, Eryaman ve Ümitköy'de yaşayan ve çevrede çalışan kişilere konum hedefli reklamlar."
-      },
-      {
-        "baslik": "Tek dokunuşla rezervasyon",
-        "metin": "Reklamlar doğrudan WhatsApp'a, aramaya ve yol tarifine açılır."
-      },
-      {
-        "baslik": "Hafta içi kampanyalar",
-        "metin": "Hafta içi akşam yemeği ve iş çıkışı için ayrı kampanya ve içerikler."
-      },
-      {
-        "baslik": "Aile ve grup yemekleri",
-        "metin": "Bahçe, kalabalık masa ve özel gün kutlamaları için ayrı içerik ve reklam kurguları."
-      },
-      {
-        "baslik": "UGC ve misafir yorumları",
-        "metin": "İçerik üreticisi videoları ve misafir yorumları öne çıkarılır; ilk kez gelecekler için güven oluşturur."
-      }
-    ]
-  },
   "sartlar": [
     "Fiyatlara KDV dahil değildir; KDV ayrıca gösterilmiştir.",
     "Reklam bütçesi hizmet bedeline dahil değildir; doğrudan Meta'ya ödenir.",
     "Bu teklif, son geçerlilik tarihine kadar geçerlidir."
-  ]
+  ],
+  "fiyatKarti": true
 }

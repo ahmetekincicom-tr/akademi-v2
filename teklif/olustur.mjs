@@ -479,6 +479,37 @@ function yatirimSayfasi(v, P, no = "02") {
     </div>`;
   }
 
+  const fk = v.fiyatKarti && v.gruplar.length === 1;
+  let fiyatKartiHtml = "";
+  if (fk) {
+    const g = v.gruplar[0];
+    const satir = v.satirlar.find((x) => !x.dahil && !x.opsiyon) || {};
+    fiyatKartiHtml = `
+      <div class="fk esnek">
+        <div class="fk__ust">
+          <div>
+            <span class="mono-etiket">${e(g.baslik)}</span>
+            <b class="fk__ad">${e(satir.ad || "")}</b>
+          </div>
+          <span class="fk__cip">${IKON.saat}Başlangıç · ${e(v.baslangic || "3 iş günü")}</span>
+        </div>
+        <div class="fk__hizmetler">${v.kartlar
+          .map((h) => `<div><span>${h.no}</span><b>${e(h.ad)}</b></div>`)
+          .join("")}</div>
+        <div class="fk__alt">
+          <div class="fk__dokum">
+            <div><span>Hizmet bedeli</span><b>${para(g.ara)}${periyotEk(g.p)}</b></div>
+            ${g.indirimler.map((x) => `<div><span>${e(x.etiket)}</span><b>−${para(x.tutar)}</b></div>`).join("")}
+            <div><span>KDV (%${v.kdvOrani})</span><b>${para(g.kdv)}</b></div>
+          </div>
+          <div class="fk__toplam">
+            <span class="mono-etiket">KDV dahil toplam</span>
+            <strong>${para(g.toplam)}<small>${periyotEk(g.p)}</small></strong>
+          </div>
+        </div>
+      </div>`;
+  }
+
   const odeme = v.odemeSecenekleri
     .map(
       (o) => `
@@ -494,7 +525,7 @@ function yatirimSayfasi(v, P, no = "02") {
   <section class="sayfa">
     ${izgara(false)}
     ${P.ust(v, "Ücretlendirme")}
-    <div class="govde govde--yay">
+    <div class="govde ${fk ? "govde--ritim" : "govde--yay"}">
       <div class="bolum-bas">
         <div>
           <div class="kicker">${no} · Ücretlendirme</div>
@@ -507,10 +538,10 @@ function yatirimSayfasi(v, P, no = "02") {
         </div>
       </div>
 
-      <div class="tablo">
+      ${fk ? fiyatKartiHtml : `<div class="tablo">
         <div class="tablo__satir tablo__bas"><div>#</div><div>Hizmet</div><div>Periyot</div><div class="sag">Tutar (KDV hariç)</div></div>
         ${satirlar}
-      </div>
+      </div>`}
 
       ${
         v.paketOzeti?.length
@@ -520,10 +551,10 @@ function yatirimSayfasi(v, P, no = "02") {
           : ""
       }
 
-      <div class="yatirim-alt">
+      ${fk ? "" : `<div class="yatirim-alt">
         ${teslim}
         <div class="toplam">${toplam}</div>
-      </div>
+      </div>`}
 
       ${butce}
 

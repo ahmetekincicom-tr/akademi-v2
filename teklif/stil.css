@@ -554,3 +554,29 @@ a { color: inherit; text-decoration: none; }
 .ozet-kutu li { display: grid; grid-template-columns: 4.2mm 1fr; gap: 2.4mm; align-items: start; font-size: 8.6pt; line-height: 1.38; color: var(--body); }
 .ozet-kutu .tik { width: 4.2mm; height: 4.2mm; }
 .ozet-kutu .tik svg { width: 2.9mm; height: 2.9mm; }
+
+/* ───────── FİYAT KARTI (tek paket; sayfayı dolduran büyük kart) ───────── */
+.fk {
+  position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 6mm;
+  padding: 9mm; border-radius: 4.4mm; background: radial-gradient(120% 90% at 100% 0%, #3a2f12 0%, #221e17 45%, #17140f 85%); color: var(--on-dark);
+}
+.fk::after { content: ""; position: absolute; right: -24mm; top: -24mm; width: 70mm; height: 70mm; border-radius: 50%; border: 0.6pt solid #f2c23033; }
+.fk > * { position: relative; }
+.fk__ust { display: flex; align-items: flex-start; justify-content: space-between; gap: 6mm; }
+.fk__ust .mono-etiket { display: block; color: var(--yellow); }
+.fk__ad { display: block; margin-top: 2mm; font-size: 19pt; font-weight: 800; letter-spacing: -0.04em; line-height: 1.1; color: #fffaf0; max-width: 110mm; }
+.fk__cip { flex: none; display: inline-flex; align-items: center; gap: 1.6mm; padding: 1.6mm 3.2mm; border-radius: 6mm; background: #f5f0e614; border: 0.6pt solid var(--line-dark); font-size: 7.6pt; font-weight: 600; color: var(--on-dark); white-space: nowrap; }
+.fk__cip svg { width: 3.4mm; height: 3.4mm; color: var(--yellow); }
+.fk__hizmetler { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.fk__hizmetler > div { display: flex; align-items: center; gap: 3mm; padding: 4mm 4.4mm; border-radius: 3mm; background: #f5f0e60d; border: 0.6pt solid var(--line-dark); }
+.fk__hizmetler span { flex: none; width: 7.4mm; height: 7.4mm; border-radius: 2mm; display: grid; place-items: center; background: var(--yellow); color: var(--ink); font-family: var(--mono); font-size: 7.2pt; font-weight: 600; }
+.fk__hizmetler b { font-size: 10pt; font-weight: 700; letter-spacing: -0.015em; color: #fffaf0; }
+.fk__alt { display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end; padding-top: 6mm; border-top: 0.6pt dashed var(--line-dark); }
+.fk__dokum { display: grid; gap: 1.8mm; max-width: 80mm; }
+.fk__dokum div { display: flex; justify-content: space-between; gap: 6mm; font-size: 8.6pt; color: var(--on-dark-muted); }
+.fk__dokum b { font-family: var(--mono); font-weight: 500; color: var(--on-dark); }
+.fk__dokum small { font-size: 7pt; }
+.fk__toplam { text-align: right; }
+.fk__toplam .mono-etiket { display: block; color: var(--on-dark-faint); }
+.fk__toplam strong { display: block; margin-top: 1.6mm; font-size: 38pt; font-weight: 800; letter-spacing: -0.055em; line-height: 0.95; color: var(--yellow); white-space: nowrap; }
+.fk__toplam strong small { font-size: 11pt; font-weight: 600; letter-spacing: 0; color: var(--on-dark-muted); margin-left: 1mm; }
