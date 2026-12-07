@@ -6,9 +6,9 @@
     "firma": "Köy Bahçesi Ocakbaşı",
     "tamUnvan": "Ocakbaşı restoran · Bağlıca, Ankara"
   },
-  "konu": "Sosyal medya yönetimi, Meta reklam yönetimi ve aylık video / fotoğraf çekimi",
-  "kapakBaslik": "Masalarınız [hafta içi de] dolsun.",
-  "kapsamBaslik": "Ocaktan [masaya] tek ekip",
+  "konu": "Sosyal medya yönetimi, Meta reklam yönetimi, video / fotoğraf çekimi ve UGC marketing",
+  "kapakBaslik": "[Dijital Medya] Yönetimi",
+  "kapsamBaslik": "Hizmet [kapsamı]",
   "hizmetler": [
     {
       "kod": "sosyal-medya",
@@ -31,7 +31,7 @@
       "etiket": "META · BAĞLICA VE ÇEVRESİ · REZERVASYON",
       "sure": "Aylık",
       "not": "",
-      "ozet": "Bağlıca, Etimesgut, Eryaman ve Ümitköy çevresindeki kişileri restoranınıza ve rezervasyon hattınıza taşıyan reklamlar.",
+      "ozet": "Bağlıca, Etimesgut, Eryaman ve Ümitköy çevresindeki kişilere ulaşan; rezervasyon, arama ve yol tarifi odaklı reklamlar.",
       "kapsam": [
         "Reklam hesabı, sayfa ve WhatsApp bağlantılarının kontrolü ve kurulumu",
         "Restoran çevresine konum hedefli rezervasyon, arama ve yol tarifi kampanyaları",
@@ -55,20 +55,36 @@
         "Reels ve reklam videolarının kurgusu, altyazı ve müzik",
         "Çekim öncesi içerik fikirleri ve çekim listesi"
       ]
+    },
+    {
+      "kod": "icerik-uretimi",
+      "ad": "UGC Marketing",
+      "paket": "restoran",
+      "grup": "uretim",
+      "etiket": "İÇERİK ÜRETİCİLERİ · DOĞAL VİDEOLAR",
+      "sure": "Aylık",
+      "ozet": "Misafir gözünden, doğal ve samimi videolar; reklamlarda ve hesapta en güvenilir görünen içerik türü.",
+      "kapsam": [
+        "İçerik üreticilerinin seçimi ve yönetimi",
+        "Video fikirleri, brif ve kısa senaryolar",
+        "Aylık 2 UGC video: deneyim, tadım ve yorum videoları",
+        "UGC videolarının reklamlarda test edilmesi",
+        "Kullanım izinleri ve teslim takibi"
+      ]
     }
   ],
   "paketler": {
     "restoran": {
-      "ad": "Sosyal Medya + Meta Reklam + Çekim Paketi",
-      "etiket": "Paket · Yönetim + reklam + ayda 4 yarım gün çekim",
+      "ad": "Dijital Medya Yönetimi Paketi",
+      "etiket": "Paket · Sosyal medya + Meta reklam + çekim + UGC",
       "fiyat": 35000,
       "periyot": "aylik"
     }
   },
   "strateji": {
     "kicker": "Müşteri kazanım planı",
-    "baslik": "Görenden [masadaki misafire].",
-    "metin": "Ocakbaşında karar gözle verilir. Ateşi, közü ve sunumu iştah açan videolarla gösteriyor, çevredeki kişileri rezervasyona ve yol tarifine yönlendiriyoruz.",
+    "baslik": "Nasıl [ilerleyeceğiz]?",
+    "metin": "Ocakbaşında karar gözle verilir. Ateşi, közü ve sunumu gösteren içeriklerle markayı görünür kılıyor; reklamları rezervasyon, arama ve yol tarifine yönlendiriyoruz.",
     "yolHaritasi": [
       {
         "zaman": "1. ay · Kuruluş",
@@ -90,11 +106,11 @@
       },
       {
         "zaman": "3. ay · Büyüme",
-        "baslik": "Düzenli misafir akışı",
+        "baslik": "Büyüme",
         "maddeler": [
-          "Hafta içi doluluk kampanyaları",
+          "Hafta içi kampanyaları",
           "Özel gün ve grup yemeği kurguları",
-          "Tekrar gelen misafir içerikleri"
+          "UGC içeriklerle yeni kitleler"
         ]
       }
     ],
@@ -109,19 +125,19 @@
       },
       {
         "baslik": "Tek dokunuşla rezervasyon",
-        "metin": "Reklamlar doğrudan WhatsApp'a, aramaya ve yol tarifine açılır; misafir masa ayırtmak için uğraşmaz."
+        "metin": "Reklamlar doğrudan WhatsApp'a, aramaya ve yol tarifine açılır."
       },
       {
-        "baslik": "Hafta içi doluluk",
-        "metin": "Sakin günler için akşam yemeği ve iş çıkışı kampanyalarıyla hafta içi masaları doldururuz."
+        "baslik": "Hafta içi kampanyalar",
+        "metin": "Hafta içi akşam yemeği ve iş çıkışı için ayrı kampanya ve içerikler."
       },
       {
         "baslik": "Aile ve grup yemekleri",
         "metin": "Bahçe, kalabalık masa ve özel gün kutlamaları için ayrı içerik ve reklam kurguları."
       },
       {
-        "baslik": "Misafir yorumları",
-        "metin": "Memnun misafirlerin yorumları ve Google puanı içeriklerde öne çıkarılır; ilk kez gelecekler için güven oluşturur."
+        "baslik": "UGC ve misafir yorumları",
+        "metin": "İçerik üreticisi videoları ve misafir yorumları öne çıkarılır; ilk kez gelecekler için güven oluşturur."
       }
     ]
   },
@@ -129,15 +145,5 @@
     "Fiyatlara KDV dahil değildir; KDV ayrıca gösterilmiştir.",
     "Reklam bütçesi hizmet bedeline dahil değildir; doğrudan Meta'ya ödenir.",
     "Bu teklif, son geçerlilik tarihine kadar geçerlidir."
-  ],
-  "paketOzeti": [
-    "Instagram ve Facebook yönetimi",
-    "Aylık 12 gönderi; Reels ve karusel",
-    "Ayda 4 yarım günlük çekim",
-    "Video kurgusu ve fotoğraf düzenleme",
-    "Meta reklam kurulumu ve yönetimi",
-    "Rezervasyon ve yol tarifi kampanyaları",
-    "Yorum ve mesaj takibi",
-    "Aylık rapor ve değerlendirme görüşmesi"
   ]
 }
